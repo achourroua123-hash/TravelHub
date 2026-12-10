@@ -1,0 +1,21 @@
+ASSISTANT IA - TravelHub
+
+Installation : copiez assistant_ia.php et le dossier ia/ à la racine du projet TravelHub.
+Ouvrez : http://localhost/TravelHub/assistant_ia.php
+(avec Apache et MySQL démarrés, adaptez l'adresse si besoin)
+
+Aucun de vos fichiers n'est modifié et la base n'est pas changée (lecture seule).
+
+Option : pour ajouter un lien dans le menu, ajoutez vous-même dans layouts/_header1.php,
+dans <ul class="menu-list"> :
+<li><a href="assistant_ia.php">Assistant IA</a></li>
+
+Fonctionnement (à expliquer à la soutenance) :
+1. Compréhension : le texte est normalisé, puis on détecte le type d'offre, le budget,
+   le nombre de personnes, le lieu et les envies (plage, histoire, nature, détente, luxe).
+2. Filtrage : les offres qui ne respectent pas les critères sont écartées.
+3. Classement : score selon la destination et les envies, puis prix croissant.
+4. Explication : chaque résultat indique pourquoi il est proposé.
+
+Limites : IA à base de règles (pas de modèle entraîné), mots-clés en français,
+pas de négations ("pas de plage"), pas de filtre sur les dates.
