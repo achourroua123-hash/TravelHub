@@ -6,12 +6,13 @@ class DatabaseController
     public function __construct()
     {
         if (!$this->link) {
-            $server = 'localhost';
-            $login = 'root';
-            $password = '';
-            $database = 'travelhub';
+            $server = 'sql7.freesqldatabase.com';
+            $login = 'sql7842969';
+            $password = 'jgS3QCFxGd';
+            $database = 'sql7842969';
+            $port = 3306;
             try {
-                $this->link = new mysqli($server, $login, $password, $database);
+                $this->link = new mysqli($server, $login, $password, $database, $port);
                 if ($this->link->connect_error) {
                     die('Connection failed: ' . $this->link->connect_error);
                 }
